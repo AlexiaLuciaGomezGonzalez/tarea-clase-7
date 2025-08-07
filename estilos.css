@@ -1,0 +1,285 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    font-family: "Libertinus Serif", serif;
+    font-weight: 700;
+}
+
+p{
+    font-family: "Nata Sans", sans-serif;
+    font-size: 35px;
+    text-align: center;
+}
+
+#cajageneral{
+    width: 1300px;
+    height: 850px;
+    background-color: rgb(247, 92, 3);
+    position: relative;
+    left: 25px;
+}
+  
+@keyframes crecer{
+    0%{
+        background-color: rgba(241, 196, 15, 0.411);
+        width: 0px;
+        
+    }
+
+ 
+    50%{
+        background-color: rgb(34, 117, 165);
+        width: 1000px;
+    }
+
+    75%{
+        
+        background-color: rgb(34, 117, 165);
+        width: 1000px;
+    }
+
+
+    100%{
+        background-color: rgba(241, 196, 15, 0.411);
+        width: 0px;
+    }
+}
+
+@keyframes crecerpregunta{
+    0%{
+        width: 0px;
+        padding-left: 0;
+        color: rgba(0, 0, 0, 0);
+    }
+
+    10%{
+        color: rgba(0, 0, 0, 0);
+        width: 500px;
+    }
+
+    50%{
+        color: rgba(0, 0, 0, 0.555);
+        width: 500px;
+    }
+
+    75%{
+        
+        width: 500px;
+        padding-left: 500px;
+        color: black;
+    }
+
+    85%{
+        color: rgba(0, 255, 255, 0);
+    }
+
+    100%{
+        padding-left: 100px;
+        width: 0px;
+        color: rgba(0, 0, 0, 0);
+    }
+}
+
+
+#cajafondo{
+    width: 600px;
+    height: 850px;
+    position: absolute;
+    background-color: rgb(34, 117, 165);
+    animation: crecer 10s ease-in-out infinite;
+}
+
+#cajapregunta{
+    height: 100px;
+    width: 200px;
+    background-color: rgba(0, 0, 255, 0);
+    animation: crecerpregunta 10s ease-in-out infinite;
+}
+
+#cajapregunta h1{
+    font-size: 75px;
+    
+}
+
+
+#cajapresentacion {
+    width: 950px;
+    height: 550px;
+    position: absolute;
+    top: 95px;
+    right: 20px;
+    transition: transform 1s;
+    border: 8px solid rgb(241, 196, 15);
+}
+
+
+#cajapresentacion::before {
+    content: "";
+    position: absolute;
+    inset: 0; 
+    background-image: url(img/fondoflores.jpg);
+    background-size: cover;
+    opacity: 0.9; 
+    
+}
+
+#cajapresentacion > * {
+    position: relative;
+    z-index: 1;
+}
+
+#cajapresentacion:hover{
+    transform: rotateY(25deg);
+    
+}
+
+#cajatitulo{
+    width: all;
+    height: 100px;
+    background-color: rgb(241, 196, 15);
+}
+
+#cajapalabra{
+    width: 500px;
+    height: 70px;
+    background-color: rgb(241, 196, 15);
+    position: absolute;
+    top: 15px;
+    left: 0px;
+}
+
+#cajaedad{
+    width: 200px;
+    height: 70px;
+    background-color: rgb(241, 196, 15);
+    position: absolute;
+    right: 15px;
+    top: 15px;
+}
+
+
+#cajafoto{
+    width: 250px;
+    height: 550px;
+    background-image: url(img/fondo-pagina.jpg);
+    background-size: cover;
+    border: 6px solid rgb(241, 196, 15);
+    position: absolute;
+    left: 27px;
+    top: 95px;
+    transition: transform 1s, border-radius 1s;
+    
+}
+
+#cajafoto:hover{
+    transform: scale(110%);
+    border-radius: 20px;
+}
+
+@keyframes expandir{
+
+    0%{
+        width: 100px;
+        border-radius: 50%;
+        background-color: rgba(238, 223, 88, 0.616);
+    }
+
+    100%{
+        width: 1100px;
+        border-radius: 25px;
+        background-color: rgb(241, 196, 15);
+    }
+}
+
+@keyframes desexpandir{
+
+    0%{
+        width: 1100px;
+        border-radius: 25px;
+        background-color: rgb(241, 196, 15);
+    }
+
+    100%{
+        width: 100px;
+        border-radius: 50%;
+        background-color: rgba(252, 255, 209, 0.342);
+    }
+}
+
+#logo{
+    width: 100px;
+    height: 100px;
+    background-color: rgba(252, 255, 209, 0.342);
+    position: relative;
+    border-radius: 50%;
+    top: 720px;
+    left: 25px;
+    animation: desexpandir 2s ease-in-out forwards;
+    background-image: url(img/iconowss.png);
+    background-position: center;
+    background-size: 65px;
+    background-repeat: no-repeat;
+}
+
+#logo:hover{
+    animation: expandir 2s ease-in-out forwards;
+}
+
+#cajapalabra h1{
+    text-align: center;
+    text-decoration: underline 3px;
+    font-size: 70px;
+}
+
+#cajaedad h1{
+    text-align: center;
+    padding-top: 20px;
+}
+
+@keyframes numero-expandir{
+    0%{
+        width: 0px;
+        color: rgba(240, 248, 255, 0);
+    }
+
+    75%{
+        width: 900px;
+        color: rgba(240, 248, 255, 0);
+    }
+
+    100%{
+        width: 1100px;
+        color: black;
+    }
+}
+
+@keyframes numero-normal{
+    0%{
+        color: rgba(240, 248, 255, 0);
+    }
+
+    100%{
+        color: rgba(240, 248, 255, 0);
+    }
+}
+
+#cajanumero{
+    height: 60px;
+    width: 1100px;
+    background-color: rgba(165, 42, 42, 0);
+    position: absolute;
+    top: 15px;
+    animation: numero-normal 1s forwards;
+}
+
+#cajanumero h1{
+    padding-top: 20px;
+    padding-left: 600px;
+    
+}
+
+#cajanumero:hover{
+    animation: numero-expandir 2s linear forwards;
+}
